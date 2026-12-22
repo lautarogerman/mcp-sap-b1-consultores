@@ -2,6 +2,8 @@
 
 Conector MCP para SAP Business One (SQL Server).
 
+> **Proyecto personal, hecho para aprender.** Pensado para probar en un entorno local con una base de prueba.
+
 Permite que una IA (Claude u otra compatible con MCP) **consulte** una base de SAP Business One en castellano.
 
 > **MCP** es un estándar para que una IA use herramientas externas. Este proyecto es el "enchufe" entre la IA y tu base.
