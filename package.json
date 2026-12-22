@@ -1,0 +1,32 @@
+{
+  "name": "sap-b1-mcp",
+  "version": "0.1.0",
+  "description": "Servidor MCP para conectar Claude Code a la base SQL Server de SAP Business One (dev tooling: exploracion de esquema, vistas, SPs, tablas de usuario)",
+  "type": "module",
+  "main": "dist/demo.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "start:demo": "node dist/demo.js",
+    "start:dev": "node dist/dev.js",
+    "test:integration": "npm run build && vitest run --config vitest.integration.config.ts",
+    "test:all": "npm test && npm run test:integration",
+    "inspector:cli": "inspector --cli node dist/demo.js --method tools/list",
+    "inspector": "inspector node dist/demo.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "dotenv": "^16.4.5",
+    "mssql": "^11.0.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^2.20.0",
+    "@types/mssql": "^9.1.5",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^5.1.2"
+  },
+  "license": "MIT"
+}
